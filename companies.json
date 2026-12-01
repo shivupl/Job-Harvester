@@ -4487,6 +4487,13 @@
   "verified_at": "2026-11-16T23:10:42+00:00"
  },
  {
+  "slug": "enzianlabs",
+  "ats": "ashby",
+  "name": "enzianlabs",
+  "open_roles": 2,
+  "verified_at": "2026-12-01T04:23:17+00:00"
+ },
+ {
   "slug": "epickids",
   "ats": "greenhouse",
   "name": "Epic Kids Inc.",
@@ -9952,6 +9959,13 @@
   "name": "quantummetric",
   "open_roles": 9,
   "verified_at": "2026-11-16T23:10:42+00:00"
+ },
+ {
+  "slug": "quartzy",
+  "ats": "lever",
+  "name": "quartzy",
+  "open_roles": 2,
+  "verified_at": "2026-12-01T04:23:17+00:00"
  },
  {
   "slug": "questanalytics",
