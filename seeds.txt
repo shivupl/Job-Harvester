@@ -698,6 +698,7 @@ currencycap
 current81
 curtsy
 customerio
+cx2
 cylera
 cyngn
 cypressio
@@ -1733,6 +1734,8 @@ protege
 proteinqure
 protocol
 proton
+provectus
+prowork.ai
 proxima-fusion
 pspdfkit
 public

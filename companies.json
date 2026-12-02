@@ -9849,6 +9849,20 @@
   "verified_at": "2026-11-16T23:10:42+00:00"
  },
  {
+  "slug": "provectus",
+  "ats": "lever",
+  "name": "provectus",
+  "open_roles": 46,
+  "verified_at": "2026-12-02T12:12:24+00:00"
+ },
+ {
+  "slug": "prowork.ai",
+  "ats": "ashby",
+  "name": "prowork.ai",
+  "open_roles": 9,
+  "verified_at": "2026-12-02T12:12:24+00:00"
+ },
+ {
   "slug": "proxima-fusion",
   "ats": "ashby",
   "name": "proxima-fusion",
