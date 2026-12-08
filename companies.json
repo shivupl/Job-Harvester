@@ -959,6 +959,13 @@
   "verified_at": "2026-11-16T23:10:42+00:00"
  },
  {
+  "slug": "alltrails",
+  "ats": "lever",
+  "name": "alltrails",
+  "open_roles": 1,
+  "verified_at": "2026-12-08T03:18:36+00:00"
+ },
+ {
   "slug": "alluxio",
   "ats": "lever",
   "name": "alluxio",
@@ -2443,6 +2450,13 @@
   "verified_at": "2026-11-16T23:10:42+00:00"
  },
  {
+  "slug": "brightnetwork",
+  "ats": "greenhouse",
+  "name": "Bright Network",
+  "open_roles": 1,
+  "verified_at": "2026-12-08T03:18:36+00:00"
+ },
+ {
   "slug": "brightwheel",
   "ats": "ashby",
   "name": "brightwheel",
@@ -2518,6 +2532,13 @@
   "name": "butter",
   "open_roles": 1,
   "verified_at": "2026-11-16T23:10:42+00:00"
+ },
+ {
+  "slug": "buzzfeed",
+  "ats": "greenhouse",
+  "name": "Employment Opportunities at BuzzFeed, Inc.",
+  "open_roles": 6,
+  "verified_at": "2026-12-08T03:18:36+00:00"
  },
  {
   "slug": "c3iot",
@@ -3106,6 +3127,13 @@
   "name": "cloaked",
   "open_roles": 10,
   "verified_at": "2026-11-16T23:10:42+00:00"
+ },
+ {
+  "slug": "cloudbees",
+  "ats": "ashby",
+  "name": "cloudbees",
+  "open_roles": 23,
+  "verified_at": "2026-12-08T03:18:36+00:00"
  },
  {
   "slug": "cloudflare",
@@ -3729,6 +3757,13 @@
   "name": "cx2",
   "open_roles": 5,
   "verified_at": "2026-11-16T23:10:42+00:00"
+ },
+ {
+  "slug": "cypressio",
+  "ats": "greenhouse",
+  "name": "Cypress.io",
+  "open_roles": 1,
+  "verified_at": "2026-12-08T03:18:36+00:00"
  },
  {
   "slug": "dandelionhealth",
@@ -5964,6 +5999,13 @@
   "verified_at": "2026-11-16T23:10:42+00:00"
  },
  {
+  "slug": "heard",
+  "ats": "lever",
+  "name": "heard",
+  "open_roles": 1,
+  "verified_at": "2026-12-08T03:18:36+00:00"
+ },
+ {
   "slug": "heartaerospace",
   "ats": "greenhouse",
   "name": "Heart Aerospace",
@@ -6930,6 +6972,13 @@
   "verified_at": "2026-11-16T23:10:42+00:00"
  },
  {
+  "slug": "kinelo",
+  "ats": "greenhouse",
+  "name": "Kinelo",
+  "open_roles": 1,
+  "verified_at": "2026-12-08T03:18:36+00:00"
+ },
+ {
   "slug": "kingdom",
   "ats": "ashby",
   "name": "kingdom",
@@ -7222,6 +7271,13 @@
   "name": "letta",
   "open_roles": 4,
   "verified_at": "2026-11-16T23:10:42+00:00"
+ },
+ {
+  "slug": "lettrlabs",
+  "ats": "greenhouse",
+  "name": "LettrLabs",
+  "open_roles": 11,
+  "verified_at": "2026-12-08T03:18:36+00:00"
  },
  {
   "slug": "level",
@@ -8939,6 +8995,13 @@
   "verified_at": "2026-11-16T23:10:42+00:00"
  },
  {
+  "slug": "ouster",
+  "ats": "ashby",
+  "name": "ouster",
+  "open_roles": 28,
+  "verified_at": "2026-12-08T03:18:36+00:00"
+ },
+ {
   "slug": "output",
   "ats": "ashby",
   "name": "output",
@@ -9553,6 +9616,13 @@
   "name": "ployai",
   "open_roles": 7,
   "verified_at": "2026-11-16T23:10:42+00:00"
+ },
+ {
+  "slug": "pmdsoft",
+  "ats": "lever",
+  "name": "pmdsoft",
+  "open_roles": 1,
+  "verified_at": "2026-12-08T03:18:36+00:00"
  },
  {
   "slug": "pod-network",
@@ -10493,6 +10563,13 @@
   "verified_at": "2026-11-16T23:10:42+00:00"
  },
  {
+  "slug": "rightfoot",
+  "ats": "ashby",
+  "name": "rightfoot",
+  "open_roles": 1,
+  "verified_at": "2026-12-08T03:18:36+00:00"
+ },
+ {
   "slug": "rigup",
   "ats": "greenhouse",
   "name": "RigUp",
@@ -10750,6 +10827,13 @@
   "name": "sailorhealth",
   "open_roles": 157,
   "verified_at": "2026-11-16T23:10:42+00:00"
+ },
+ {
+  "slug": "salesjack",
+  "ats": "ashby",
+  "name": "salesjack",
+  "open_roles": 3,
+  "verified_at": "2026-12-08T03:18:36+00:00"
  },
  {
   "slug": "salespatriot",
@@ -12320,6 +12404,13 @@
   "verified_at": "2026-11-16T23:10:42+00:00"
  },
  {
+  "slug": "tmc",
+  "ats": "greenhouse",
+  "name": "The Movement Cooperative",
+  "open_roles": 1,
+  "verified_at": "2026-12-08T03:18:36+00:00"
+ },
+ {
   "slug": "togetherai",
   "ats": "greenhouse",
   "name": "Together AI",
@@ -13277,6 +13368,13 @@
   "name": "wealthsimple",
   "open_roles": 42,
   "verified_at": "2026-11-16T23:10:42+00:00"
+ },
+ {
+  "slug": "weave",
+  "ats": "ashby",
+  "name": "weave",
+  "open_roles": 22,
+  "verified_at": "2026-12-08T03:18:36+00:00"
  },
  {
   "slug": "weaviate",
