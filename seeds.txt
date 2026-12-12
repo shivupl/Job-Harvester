@@ -67,6 +67,7 @@ Finfare
 FleetWorks
 Framenergy
 Freeplay
+GDI
 Goodcover
 GordianSoftware
 GovSignals
