@@ -1915,6 +1915,7 @@ schoolhouse-world
 scm
 scoot
 scopely
+scorecard
 scout24
 scrapinghub
 screenplay
