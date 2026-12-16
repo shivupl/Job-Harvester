@@ -8414,6 +8414,13 @@
   "verified_at": "2026-11-16T23:10:42+00:00"
  },
  {
+  "slug": "newlantern",
+  "ats": "ashby",
+  "name": "newlantern",
+  "open_roles": 4,
+  "verified_at": "2026-12-16T06:52:35+00:00"
+ },
+ {
   "slug": "newsela",
   "ats": "greenhouse",
   "name": "Newsela",

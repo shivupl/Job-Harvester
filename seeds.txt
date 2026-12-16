@@ -1487,6 +1487,7 @@ nevoya
 newcontext
 newfrontinsurance
 newglobesandbox
+newlantern
 newsela
 newstore
 nexhealth
